@@ -163,7 +163,7 @@ const TermsOfService = () => {
               <section className="mb-8">
                 <h2 className="text-[19px] font-semibold mb-3">12. Governing Law</h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  These Terms shall be governed by and construed in accordance with the laws of Germany. Any disputes arising from these Terms or your use of our services shall be subject to the exclusive jurisdiction of the courts of Germany.
+                  These Terms shall be governed by and construed in accordance with the laws of the United Kingdom. Any disputes arising from these Terms or your use of our services shall be subject to the exclusive jurisdiction of the courts of the United Kingdom.
                 </p>
               </section>
 
